@@ -1,9 +1,20 @@
 In this page I will go over the setup I use for running my own games, including module recommendations:
 
-## Modules
+## Recommended
 
 - Azure Fabula Compendia: I am not related to the developer but I think they do alright work.
 - [Token Action HUD for Unofficial Fabula Ultima](https://github.com/League-of-Fabulous-Developers/token-action-hud-fu)
+- [Quick Insert - Search Widget](https://gitlab.com/fvtt-modules-lab/quick-insert): Incredible for GMs as it indexes all documents that you will regularly use. You can drag-n-drop directly from its results.
+- [Dice So Nice!](https://foundryvtt.com/packages/dice-so-nice/): A staple for most tables.
+- [Scene Defaults](https://foundryvtt.com/packages/scene-defaults): It's great to see the default properties for new scenes you make (particularly removing lightning-based visibility for tokens)
+- [Tokenizer](https://foundryvtt.com/packages/vtta-tokenizer/): Speeds up tuning up tokens for play.
+- [Random Target](https://foundryvtt.com/packages/random-target): I use its macro at the start of each NPC's turn to pick a target.
+- [Quick Send to Chat](https://foundryvtt.com/packages/roll-from-compendium/): It's great for sharing document descriptions to chat (items, spells, etc).
+
+## Optional
 - [Combat Chat](https://foundryvtt.com/packages/combat-chat): If not using the combat hud, saves a lot of going back and forth between tabs.
-- [Dice So Nice!]: A staple for most tables.
 - [Fast Flip](https://foundryvtt.com/packages/fast-flip/): Gotta flip tokens fast when play-acting during your intense conflict scenes.
+
+## Dependencies
+- [Sequencer]
+- [JB2A - Jules and Ben's Animated Assets - Free Content]
