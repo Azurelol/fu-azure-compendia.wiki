@@ -1,4 +1,4 @@
-In this page I will go over the setup I use for running my own games, including module recommendations:
+In this page I will go over the Foundry setup I use for running my own games, including module recommendations:
 
 ## Recommended
 
