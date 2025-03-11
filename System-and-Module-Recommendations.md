@@ -20,8 +20,8 @@ In this page I will go over the Foundry setup I use for running my own games, in
 - [Dice Tray](): Not that needed in this system, hut once in a while you may want a custom roll.
 
 ## Dependencies
-- [Sequencer]
-- [JB2A - Jules and Ben's Animated Assets - Free Content]
+- [Sequencer](): Many animation modules (including this one) use it.
+- [JB2A - Jules and Ben's Animated Assets - Free Content](): A lot of nice animated assets.
 
 ## Examples
 
