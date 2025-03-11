@@ -5,6 +5,7 @@ In this page I will go over the Foundry setup I use for running my own games, in
 - [Azure Fabula Compendia](): I am not definitely related to the developer but I think they do alright work. 
 - [Token Action HUD for Unofficial Fabula Ultima](https://github.com/League-of-Fabulous-Developers/token-action-hud-fu): During conflict scenes, it saves a lot of screen space not to have the big Foundry actor sheets open and handle actions through the HUD.
 - [Quick Insert - Search Widget](https://gitlab.com/fvtt-modules-lab/quick-insert): Incredible for GMs as it indexes all documents that you will regularly use. You can drag-n-drop directly from its results.
+- [Global Progress Clocks](https://foundryvtt.com/packages/global-progress-clocks/): The best module IMHO for handling clocks, as it's very easy to add/remove them and for everyone to see them.
 - [Dice So Nice!](https://foundryvtt.com/packages/dice-so-nice/): A staple for most tables.
 - [Scene Defaults](https://foundryvtt.com/packages/scene-defaults): It's great to see the default properties for new scenes you make (particularly removing lightning-based visibility for tokens)
 - [Battle Transitions](https://github.com/Unarekin/FoundryVTT-Battle-Transitions): Works very nicely with the above. Set up custom transitions for specific boss arenas!
@@ -15,6 +16,7 @@ In this page I will go over the Foundry setup I use for running my own games, in
 ## Optional
 - [Combat Chat](https://foundryvtt.com/packages/combat-chat): If not using the combat hud, saves a lot of going back and forth between tabs.
 - [Fast Flip](https://foundryvtt.com/packages/fast-flip/): Gotta flip tokens fast when play-acting during your intense conflict scenes.
+- [Dice Tray](): Not that needed in this system, hut once in a while you may want a custom roll.
 
 ## Dependencies
 - [Sequencer]
