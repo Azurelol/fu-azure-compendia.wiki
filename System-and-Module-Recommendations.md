@@ -3,7 +3,7 @@ In this page I will go over the setup I use for running my own games, including 
 ## Recommended
 
 - [Azure Fabula Compendia](): I am not related to the developer but I think they do alright work. 
-- [Token Action HUD for Unofficial Fabula Ultima](https://github.com/League-of-Fabulous-Developers/token-action-hud-fu)
+- [Token Action HUD for Unofficial Fabula Ultima](https://github.com/League-of-Fabulous-Developers/token-action-hud-fu): During conflict scenes, it saves a lot of screen space not to have the big Foundry actor sheets open and handle actions through the HUD.
 - [Quick Insert - Search Widget](https://gitlab.com/fvtt-modules-lab/quick-insert): Incredible for GMs as it indexes all documents that you will regularly use. You can drag-n-drop directly from its results.
 - [Dice So Nice!](https://foundryvtt.com/packages/dice-so-nice/): A staple for most tables.
 - [Scene Defaults](https://foundryvtt.com/packages/scene-defaults): It's great to see the default properties for new scenes you make (particularly removing lightning-based visibility for tokens)
