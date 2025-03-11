@@ -2,7 +2,7 @@ In this page I will go over the setup I use for running my own games, including 
 
 ## Recommended
 
-- Azure Fabula Compendia: I am not related to the developer but I think they do alright work.
+- [Azure Fabula Compendia](): I am not related to the developer but I think they do alright work. 
 - [Token Action HUD for Unofficial Fabula Ultima](https://github.com/League-of-Fabulous-Developers/token-action-hud-fu)
 - [Quick Insert - Search Widget](https://gitlab.com/fvtt-modules-lab/quick-insert): Incredible for GMs as it indexes all documents that you will regularly use. You can drag-n-drop directly from its results.
 - [Dice So Nice!](https://foundryvtt.com/packages/dice-so-nice/): A staple for most tables.
