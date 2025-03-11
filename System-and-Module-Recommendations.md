@@ -12,7 +12,7 @@ In this page I will go over the Foundry setup I use for running my own games, in
 - [Tokenizer](https://foundryvtt.com/packages/vtta-tokenizer/): Speeds up tuning up tokens for play.
 - [Random Target](https://foundryvtt.com/packages/random-target): I use its macro at the start of each NPC's turn to pick a target.
 - [Quick Send to Chat](https://foundryvtt.com/packages/roll-from-compendium/): It's great for sharing document descriptions to chat (items, spells, etc).
-- [Azure Fabula Compendia](): I think they do alright work. Meh. Why don't you give it a try?
+- [Azure Fabula Compendia](): I think they do alright work.
 
 ## Optional
 - [Combat Chat](https://foundryvtt.com/packages/combat-chat): If not using the combat hud, saves a lot of going back and forth between tabs.
