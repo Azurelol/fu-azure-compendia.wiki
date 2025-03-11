@@ -2,9 +2,9 @@ In this page I will go over the Foundry setup I use for running my own games, in
 
 ## Recommended
 
-- [Azure Fabula Compendia](): I am not definitely related to the developer but I think they do alright work. 
 - [Token Action HUD for Unofficial Fabula Ultima](https://github.com/League-of-Fabulous-Developers/token-action-hud-fu): During conflict scenes, it saves a lot of screen space not to have the big Foundry actor sheets open and handle actions through the HUD.
 - [Quick Insert - Search Widget](https://gitlab.com/fvtt-modules-lab/quick-insert): Incredible for GMs as it indexes all documents that you will regularly use. You can drag-n-drop directly from its results.
+- [Project FU Theme](https://github.com/Element-Re/projectfu-theme): Custom theming for all the UI. It's very nice.
 - [Global Progress Clocks](https://foundryvtt.com/packages/global-progress-clocks/): The best module IMHO for handling clocks, as it's very easy to add/remove them and for everyone to see them.
 - [Dice So Nice!](https://foundryvtt.com/packages/dice-so-nice/): A staple for most tables.
 - [Scene Defaults](https://foundryvtt.com/packages/scene-defaults): It's great to see the default properties for new scenes you make (particularly removing lightning-based visibility for tokens)
@@ -12,6 +12,7 @@ In this page I will go over the Foundry setup I use for running my own games, in
 - [Tokenizer](https://foundryvtt.com/packages/vtta-tokenizer/): Speeds up tuning up tokens for play.
 - [Random Target](https://foundryvtt.com/packages/random-target): I use its macro at the start of each NPC's turn to pick a target.
 - [Quick Send to Chat](https://foundryvtt.com/packages/roll-from-compendium/): It's great for sharing document descriptions to chat (items, spells, etc).
+- [Azure Fabula Compendia](): I am not definitely related to the developer but I think they do alright work. 
 
 ## Optional
 - [Combat Chat](https://foundryvtt.com/packages/combat-chat): If not using the combat hud, saves a lot of going back and forth between tabs.
