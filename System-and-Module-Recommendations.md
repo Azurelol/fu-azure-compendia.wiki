@@ -7,6 +7,7 @@ In this page I will go over the setup I use for running my own games, including 
 - [Quick Insert - Search Widget](https://gitlab.com/fvtt-modules-lab/quick-insert): Incredible for GMs as it indexes all documents that you will regularly use. You can drag-n-drop directly from its results.
 - [Dice So Nice!](https://foundryvtt.com/packages/dice-so-nice/): A staple for most tables.
 - [Scene Defaults](https://foundryvtt.com/packages/scene-defaults): It's great to see the default properties for new scenes you make (particularly removing lightning-based visibility for tokens)
+- [Battle Transitions](https://github.com/Unarekin/FoundryVTT-Battle-Transitions): Works very nicely with the above. Set up custom transitions for specific boss arenas!
 - [Tokenizer](https://foundryvtt.com/packages/vtta-tokenizer/): Speeds up tuning up tokens for play.
 - [Random Target](https://foundryvtt.com/packages/random-target): I use its macro at the start of each NPC's turn to pick a target.
 - [Quick Send to Chat](https://foundryvtt.com/packages/roll-from-compendium/): It's great for sharing document descriptions to chat (items, spells, etc).
