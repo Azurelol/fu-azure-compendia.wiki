@@ -18,3 +18,8 @@ In this page I will go over the setup I use for running my own games, including 
 ## Dependencies
 - [Sequencer]
 - [JB2A - Jules and Ben's Animated Assets - Free Content]
+
+## Examples
+
+![image](https://github.com/user-attachments/assets/460b077a-0101-4b5c-9945-3d407b271044)
+![image](https://github.com/user-attachments/assets/8277c7ea-479c-4f01-9a17-2b29bfa1ac84)
