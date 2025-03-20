@@ -7,7 +7,7 @@ In this page I will go over the Foundry setup I use for running my own games, in
 - [Project FU Theme](https://github.com/Element-Re/projectfu-theme): Custom theming for all the UI. It's very nice.
 - [Global Progress Clocks](https://foundryvtt.com/packages/global-progress-clocks/): The best module IMHO for handling clocks, as it's very easy to add/remove them and for everyone to see them.
 - [Dice So Nice!](https://foundryvtt.com/packages/dice-so-nice/): A staple for most tables.
-- [Scene Defaults](https://foundryvtt.com/packages/scene-defaults): It's great to see the default properties for new scenes you make (particularly removing lightning-based visibility for tokens)
+- [Scene Defaults](https://foundryvtt.com/packages/scene-defaults): It's great to set the default properties for new scenes you make (particularly removing lightning-based visibility for tokens)
 - [Battle Transitions](https://github.com/Unarekin/FoundryVTT-Battle-Transitions): Works very nicely with the above. Set up custom transitions for specific boss arenas!
 - [Tokenizer](https://foundryvtt.com/packages/vtta-tokenizer/): Speeds up tuning up tokens for play.
 - [Random Target](https://foundryvtt.com/packages/random-target): I use its macro at the start of each NPC's turn to pick a target.
