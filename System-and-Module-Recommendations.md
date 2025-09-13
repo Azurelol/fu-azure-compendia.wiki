@@ -27,7 +27,7 @@ In this page I will go over the Foundry setup I use for running my own games, in
 ### Project FU Theme
 ![image](https://github.com/user-attachments/assets/e8423b46-9ce8-4bdf-b3b9-dcc562cd5a4a)
 ### Token Action HUD
-![image](https://github.com/user-attachments/assets/460b077a-0101-4b5c-9945-3d407b271044)
+<img width="738" height="705" alt="image" src="https://github.com/user-attachments/assets/dbc0c5ee-559d-42ac-80ce-edbf14531d63" />
 ### Quick Insert
 ![image](https://github.com/user-attachments/assets/8277c7ea-479c-4f01-9a17-2b29bfa1ac84)
 ### Random Target
