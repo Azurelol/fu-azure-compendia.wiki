@@ -16,11 +16,11 @@ In this page I will go over the Foundry setup I use for running my own games, in
 ## Optional
 - [Combat Chat](https://foundryvtt.com/packages/combat-chat): If not using the combat hud, saves a lot of going back and forth between tabs.
 - [Fast Flip](https://foundryvtt.com/packages/fast-flip/): Gotta flip tokens fast when play-acting during your intense conflict scenes.
-- [Dice Tray](): Not that needed in this system, hut once in a while you may want a custom roll.
+- [Dice Tray](https://foundryvtt.com/packages/dice-calculator): Not that needed in this system, hut once in a while you may want a custom roll.
 
 ## Dependencies
-- [Sequencer](): Many animation modules (including this one) use it.
-- [JB2A - Jules and Ben's Animated Assets - Free Content](): A lot of nice animated assets.
+- [Sequencer](https://foundryvtt.com/packages/sequencer/): Many animation modules (including this one) use it.
+- [JB2A - Jules and Ben's Animated Assets - Free Content](https://foundryvtt.com/packages/JB2A_DnD5e/): A lot of nice animated assets.
 
 ## Examples
 
